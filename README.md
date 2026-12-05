@@ -53,3 +53,8 @@ If `remote origin already exists`, use `git remote set-url origin https://github
 
 ## Notes
 The notebook provided trains both a Perceptron baseline and a Keras neural network. This app uses the Keras neural network. The notebook did not include model-saving code, so `train_model.py` reproduces its neural-network architecture and preprocessing, then saves the required artifacts.
+## 🚀 Live Demo
+
+Try the deployed Iris Flower Prediction application:
+
+[**🌸 Open Iris Flower Prediction App**](https://iris-flower-prediction-rftnyogrzjvy6nphrwnbed.streamlit.app/)
